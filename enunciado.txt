@@ -1,0 +1,33 @@
+Como analista de datos, es  contratado por Industrias Metalmecánicas del Norte, una empresa que implementó una red de sensores IoT en 12 máquinas críticas de su planta(ver dataset). El objetivo es identificar patrones que permitan predecir fallos antes de que ocurran. Sin embargo, el dataset proporcionado contiene múltiples problemas típicos del mundo real valores faltantes, outliers extremos, formatos inconsistentes, duplicados parciales, ruido en variables categóricas y datos fuera de rango.
+
+Limpie, transforme y explore los datos para entregar un reporte ejecutivo que permita tomar decisiones sobre mantenimiento de las maquinas.
+
+Componente 1 Data Cleaning (60%)
+Entregable Usando Python (pandas), R (tidyverse) o Tableau Prep, debes identificar y resolver al menos 8 de los siguientes problemas (documenta cada uno); resuelve entregando el dataset limpio y listo para realizar el EDA correspondiente
+
+Valores atípicos extremos (outliers)
+Valores faltantes en columnas clave
+Inconsistencia en formato de fechas, y otras columnas
+Datos duplicados semánticos (misma máquina, misma fecha_hora aprox)
+Valores fuera de rango físico
+Categorías mal escritas o inconsistentes
+Componente 2 EDA(40%)
+
+Sobre el dataset limpio, responde las siguientes preguntas mediante visualizaciones y estadísticas considerando
+
+Descripción de los datos
+Missing values, null y vacios
+Medidas de Tendencia central para todas las variables
+Histogramas, y Distribución de Datos
+Evaluacion de Outliers por medio de Dist. y caja de Bigotes
+Matriz de Correlación de variables
+Mapa de Correlación
+Entregables finales
+Reporte ejecutivo en PDF (máx. 8 páginas) que incluya
+Introducción al problema y dataset.
+Tabla de problemas encontrados y soluciones aplicadas (Data Cleaning).
+Visualizaciones clave con interpretación de negocio.
+Conclusiones y recomendaciones para mantenimiento predictivo.
+Apéndice con código (o enlace a GitHubColab).
+Código fuente (.ipynb, .R, .py o flujo de Tableau Prep .tfl) debidamente comentado.
+Dataset limpio (sensores_limpios.csv).
